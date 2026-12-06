@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-07",
+  "versions": {
+    "flowup": {
+      "nvidia": {
+        "fr": "~28 fps réels (56 affichés avec la génération d'images 2x), RTX 5070 Ti",
+        "en": "~28 real fps (56 shown with frame generation 2x), RTX 5070 Ti"
+      },
+      "amd": {
+        "fr": "non pris en charge",
+        "en": "not supported"
+      },
+      "intel": {
+        "fr": "non pris en charge",
+        "en": "not supported"
+      },
+      "state": {
+        "fr": "Jouable, stable",
+        "en": "Playable, stable"
+      },
+      "bugs": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    "sandbar": {
+      "nvidia": {
+        "fr": "pas encore mesuré",
+        "en": "not measured yet"
+      },
+      "amd": {
+        "fr": "non testé",
+        "en": "not tested"
+      },
+      "intel": {
+        "fr": "non testé",
+        "en": "not tested"
+      },
+      "state": {
+        "fr": "Bêta",
+        "en": "Beta"
+      },
+      "bugs": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    "larp": {
+      "nvidia": {
+        "fr": "30 fps stables, jamais sous 29,8 fps sur 1 s (RTX 5070 Ti, 3 tests) ; 59 affichés avec la génération d'images 2x",
+        "en": "30 fps steady, never under 29.8 fps over 1 s (RTX 5070 Ti, 3 runs); 59 shown with frame generation 2x"
+      },
+      "amd": {
+        "fr": "non testé",
+        "en": "not tested"
+      },
+      "intel": {
+        "fr": "non testé",
+        "en": "not tested"
+      },
+      "state": {
+        "fr": "Jouable, aucun crash en test ; tout est préparé au menu (≈ 2 min, plus long au tout premier lancement)",
+        "en": "Playable, no crash in tests; everything is prepared at the menu (about 2 min, longer the very first time)"
+      },
+      "bugs": {
+        "fr": "Un objet jamais vu peut apparaître avec un court retard la première fois",
+        "en": "An object never seen before can show up slightly late the first time"
+      }
+    },
+    "8gb": {
+      "nvidia": {
+        "fr": "pas mesuré par nous (fait pour les cartes 8 Go)",
+        "en": "not measured by us (made for 8 GB cards)"
+      },
+      "amd": {
+        "fr": "non pris en charge",
+        "en": "not supported"
+      },
+      "intel": {
+        "fr": "non pris en charge",
+        "en": "not supported"
+      },
+      "state": {
+        "fr": "Projet HRS",
+        "en": "HRS project"
+      },
+      "bugs": {
+        "fr": "",
+        "en": ""
+      }
+    }
+  }
+}
