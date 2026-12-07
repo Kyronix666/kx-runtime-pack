@@ -47,8 +47,8 @@
     },
     "larp": {
       "nvidia": {
-        "fr": "30 fps stables, jamais sous 29,8 fps sur 1 s (RTX 5070 Ti, 3 tests) ; 59 affichés avec la génération d'images 2x",
-        "en": "30 fps steady, never under 29.8 fps over 1 s (RTX 5070 Ti, 3 runs); 59 shown with frame generation 2x"
+        "fr": "~40 fps sans limite en Series S 1080p (1 % bas 28,6), RTX 5070 Ti ; « Amélioration NR » coûte ~5 ms par image (31-37 fps)",
+        "en": "~40 fps uncapped on Series S 1080p (1% low 28.6), RTX 5070 Ti; \"NR enhancement\" costs ~5 ms per frame (31-37 fps)"
       },
       "amd": {
         "fr": "non testé",
@@ -63,8 +63,8 @@
         "en": "Playable, no crash in tests; everything is prepared at the menu (about 2 min, longer the very first time)"
       },
       "bugs": {
-        "fr": "Un objet jamais vu peut apparaître avec un court retard la première fois",
-        "en": "An object never seen before can show up slightly late the first time"
+        "fr": "Un objet jamais vu peut apparaître avec un court retard la première fois. Amélioration NR : expérimentale, une fois un plantage GPU sur 3 essais",
+        "en": "An object never seen before can show up slightly late the first time. NR enhancement: experimental, one GPU crash in 3 runs"
       }
     },
     "8gb": {
